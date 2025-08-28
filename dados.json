@@ -1,0 +1,114 @@
+[
+    {
+        "id": 1,
+        "cpf": 71469472926,
+        "nome": "Edson Arantes do Nascimento",
+        "sobrenome": "Pelé",
+        "cidade": "23 de outubro de 1940",
+        "pais": "1.283 gols",
+        "link": "https://pt.wikipedia.org/wiki/Pel%C3%A9",
+        "imagem": "<img src='img/Pelé_1970.jpg.webp' width= '200px'>"
+    },
+
+    {
+        "id": 2,
+        "cpf": 63728483953,
+        "nome": "Diego Armando Maradona",
+        "sobrenome": "Maradona",
+        "cidade": "30 de outubro de 1960",
+        "pais": "345 gols",
+        "link": "https://pt.wikipedia.org/wiki/Diego_Maradona",
+        "imagem": "<img src='img/diego-maradona-world-cup-1990.jpg' width='200px'>"
+    },
+
+    {
+        "id": 3,
+        "cpf":  63728483954,
+        "nome": "Manuel Francisco dos Santos",
+        "sobrenome": "Garrincha",
+        "cidade": "28 de outubro de 1933",
+        "pais": "232 gols",
+        "link": "https://pt.wikipedia.org/wiki/Garrincha",
+        "imagem": "<img src='img/6eba0dff-aefc-4864-a0e5-caec110600f7.jpeg' width='200px'>"
+    },
+
+
+    {
+        "id": 4,
+        "cpf":  63754783954,
+        "nome": "Arthur Antunes Coimbra",
+        "sobrenome": "Zico",
+        "cidade": "3 de março de 1953",
+        "pais": "527 gols",
+        "link": "https://pt.wikipedia.org/wiki/Zico",
+        "imagem": "<img src='img/zico.webp' width='200px'>"
+    },
+
+
+    {
+        "id": 5,
+        "cpf":  63782543954,
+        "nome": "Ronaldo Luís Nazário de Lima",
+        "sobrenome": "Ronaldo Fenômeno",
+        "cidade": "18 de setembro de 1976",
+        "pais": "414 gols",
+        "link": "https://pt.wikipedia.org/wiki/Ronaldo_(futebolista)",
+        "imagem": "<img src='img/imgS620I11648T20190508162847.jpg' width='200px'>"
+    },
+
+
+    {
+        "id": 6,
+        "cpf":  63728483904,
+        "nome": "Michel François Platini",
+        "sobrenome": "Platini",
+        "cidade": "21 de junho de 1955",
+        "pais": "312 gols",
+        "link": "https://pt.wikipedia.org/wiki/Michel_Platini",
+        "imagem": "<img src='img/michel-platini--2820828-article.webp' width='200px'>"
+    },
+
+    {
+        "id": 7,
+        "cpf":  63836113954,
+        "nome": "Ronaldo de Assis Moreira",
+        "sobrenome": "Ronaldinho Gaúcho - Bruxo",
+        "cidade": "21 de março de 1980",
+        "pais": "337 gols",
+        "link": "https://pt.wikipedia.org/wiki/Ronaldinho_Ga%C3%BAcho",
+        "imagem": "<img src='img/ronaldinho.jpg' width='200px'>"
+    },
+
+    {
+        "id": 8,
+        "cpf":  59228483954,
+        "nome": "Lionel Andrés Messi",
+        "sobrenome": "Messi",
+        "cidade": "24 de junho de 1987",
+        "pais": "800 gols",
+        "link": "https://pt.wikipedia.org/wiki/Lionel_Messi",
+        "imagem": "<img src='img/alx_lionel-messi-barcelona-20150418-0001_original.webp' width='200px'>"
+    },
+
+    {
+        "id": 9,
+        "cpf":  63722383954,
+        "nome": "Hendrik Johannes Cruijff",
+        "sobrenome": "Cruyff",
+        "cidade": "25 de abril de 1947",
+        "pais": "401 gols",
+        "link": "https://pt.wikipedia.org/wiki/Johan_Cruyff",
+        "imagem": "<img src='img/165049403262608a50d297d_1650494032_3x2_xl.jpg' width='200px'>"
+    },
+
+    {
+        "id": 10,
+        "cpf":  63755483954,
+        "nome": "Romário de Souza Faria",
+        "sobrenome": "Romário",
+        "cidade": "29 de janeiro de 1966",
+        "pais": "1.000 gols",
+        "link": "https://pt.wikipedia.org/wiki/Rom%C3%A1rio",
+        "imagem": "<img src='img/6eba0dff-aefc-4864-a0e5-caec110600f7.jpeg' width='200px'>"
+    }
+]
